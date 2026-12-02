@@ -8,7 +8,7 @@ import { CartProvider } from "./components/site/CartContext";
 import SiteLayout from "./components/site/SiteLayout";
 
 import "../src/styles/global.css"
-import { About, Article, Blog, Contact, Testimonials } from "./pages/ContentPages";
+import { About, Article, Blog, Contact, TeamContent, Testimonials } from "./pages/ContentPages";
 import Index from "./pages/Index";
 import Services from "./pages/Services";
 import ServiceDetail from "./pages/ServiceDetail";
@@ -32,6 +32,7 @@ function App() {
                       <Route element={<SiteLayout/>}>
                       <Route path="/" element={<Index/>}/>
                       <Route path="/nosotros" element={<About/>}/>
+                      <Route path="/equipo" element={<TeamContent/>}/>
                       <Route path="/servicios" element={<Services/>}/>
                       <Route path="/servicios/:slug" element={<ServiceDetail/>}/>
 ,

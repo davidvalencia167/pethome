@@ -11,9 +11,25 @@ import reviewFour from "../assets/reseñas - 4.jpg";
 import dental from "../assets/POST PROFILAXIS.jpg";
 import renal from "../assets/PROBLEMAS RENALES - 1.jpg";
 import moquillo from "../assets/MOQUILLO.JPEG";
+import teamPhoto from "../assets/IMG_9823.JPEG";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { siteInfo } from "../data/site";
+import JhonBaez from "../assets/Jhon Baez - Med Vet.jpg";
+import Sebastian from "../assets/Sebastian Duarte - Med Vet.jpg";
+import Katherine from "../assets/Katherine Contreras - Med Vet.jpg";
+import Brillith from "../assets/Brillith Vergel - Med Vet.jpg";
+import Alejandra from "../assets/Alejandra Sandoval - Med Vet.jpg";
+import Julieth from "../assets/Julieth Hernández.jpeg";
+import Manuel from "../assets/Manuel Maldonado - Aux Vet.jpeg";
+import Johnnier from "../assets/Johnnier Camacho - Aux Vet.jpg";
+import Yender from "../assets/Yender Maldonano - Aux Vet.jpg";
+import Brayan from "../assets/Brayan.jpeg";
+import GladysSerrano from "../assets/Gladys Serrano.jpeg";
+import AnyelaContreras from "../assets/Anyela Contreras.jpeg";
+import IlaMadera from "../assets/Ila  Madera.jpeg";
+import Omaira from "../assets/Omaira.jpeg";
+import PedroSerrano from "../assets/Pedro Serrano - Conductor.jpg";
 
 const reveal = {hidden: {opacity: 0, y: 18}, visible: {opacity: 1, y: 0, transition: {duration: 0.55, ease: "easeOut" as const}}};
 
@@ -105,10 +121,89 @@ export function About() {
                     </motion.div>
                 </div>
             </section>
+            <TeamContent />
         </div>
     )
 }
 
+const teamAreas = [
+    {
+        title: "Médicos veterinarios",
+        members: [
+            { name: "John Baez Serrano", role: "Médico veterinario · MSc en medicina veterinaria · Especialista en imagenología · Diplomado en nefrourología · Director médico y representante legal", image: JhonBaez },
+            { name: "Sebastián Duarte", role: "Médico veterinario · Aspirante a especialización en cirugía veterinaria", image: Sebastian },
+            { name: "Katherine Contreras", role: "Médico veterinario", image: Katherine },
+            { name: "Brillith Vergel", role: "Médico veterinario", image: Brillith },
+            { name: "Alejandra Sandoval", role: "Médico veterinario · Aspirante a especialización en anestesia veterinaria", image: Alejandra },
+            { name: "Julieth Hernández", role: "Médico veterinario", image: Julieth }
+        ],
+    },
+
+    {
+        title: "Auxiliares veterinarios",
+        members: [
+            { name: "Manuel Maldonado", role: "Auxiliar veterinario", image: Manuel },
+            { name: "Johnnier Camacho", role: "Auxiliar veterinario", image: Johnnier },
+            { name: "Yender Maldonado", role: "Auxiliar veterinario", image: Yender }
+        ],
+    },
+
+    {
+        title: "Peluquería y grooming",
+        members: [
+            { name: "Brayan", role: "Groomer", image: Brayan }
+        ],
+    },
+
+    {
+        title: "Administración y contabilidad",
+        members: [
+            { name: "Gladys Serrano Ch", role: "Contador público · Administradora de PetHome", image: GladysSerrano },
+            { name: "Anyela Contreras", role: "Auxiliar contable · Aspirante a contador público", image: AnyelaContreras },
+            { name: "Ila  Madera", role: "Recepción Veterinaria", image: IlaMadera },
+        ],
+    },
+
+    {
+        title: "Servicios generales",
+        members: [
+            { name: "Omaira", role: "Auxiliar de servicios generales", image: Omaira }
+        ],
+    },
+
+    {
+        title: "Conductor",
+        members: [
+            { name: "Pedro Serrano Ch", role: "Conductor PetHome", image: PedroSerrano }
+        ],
+    },
+];
+
+export function TeamContent() {
+    return(
+            <div className="mx-auto max-w-360 px-5 pb-16 sm:px-8 lg:px-12 lg:pb-20">
+        <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={reveal}>
+            <p className="eyebrow">Personas que cuidan</p>
+            <h2 className="section-title mt-3">Conoce al equipo de <span className="text-brand-orange">PetHome.</span></h2>
+            <p className="mt-5 max-w-140 leading-7 text-brand-navy/60">Un equipo con diferentes responsabilidades y conocimientos que trabaja para acompañar el bienestar de cada mascota y su familia.</p>
+          </motion.div>
+          <motion.img initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.65 }} src={teamPhoto} alt="Equipo de PetHome" loading="lazy" className="aspect-[1.8] w-full rounded-[26px] object-cover shadow-xl" />
+        </div>
+        <div className="mt-12 space-y-12">
+          {teamAreas.map((area) => (
+            <section key={area.title}>
+              <h3 className="text-2xl font-extrabold tracking-[-0.04em] text-brand-navy">{area.title}</h3>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {area.members.map(({ name, role, image }, index) => <motion.article key={name} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }} variants={reveal} transition={{ delay: (index % 3) * 0.07 }} className="overflow-hidden rounded-[22px] border border-brand-navy/10 bg-white shadow-sm"><div className="flex aspect-[0.88] items-center justify-center overflow-hidden bg-brand-surface"><img src={image} alt={name} loading="lazy" className="h-full w-full object-cover object-top" /></div><div className="p-5"><h4 className="text-lg font-extrabold text-brand-navy">{name}</h4><p className="mt-2 text-sm leading-6 text-brand-navy/60">{role}</p></div></motion.article>)}
+              </div>
+            </section>
+          ))}
+        </div>
+        <div className="mt-12 flex flex-col justify-center rounded-[22px] bg-brand-navy p-7 text-white sm:p-10"><p className="eyebrow text-brand-orange">Un mismo propósito</p><h3 className="mt-3 text-3xl font-extrabold tracking-[-0.04em]">Cuidado cercano en cada detalle.</h3><p className="mt-4 leading-7 text-white/60">Cada persona aporta desde su área para hacer de PetHome un espacio de atención, orientación y bienestar.</p><Link to="/agendar-cita" className="button-primary mt-7 w-fit">Agendar una valoración <ArrowRight size={16} /></Link></div>
+    </div>
+    )
+}
 
 const articles = [
     { slug: "profilaxis-dental", category: "Prevención", title: "Una sonrisa saludable también es bienestar", excerpt: "Las bacterias dentales pueden entrar al torrente sanguíneo y afectar otros órganos", image: dental},
