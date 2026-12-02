@@ -10,6 +10,7 @@ import { siteInfo } from "../../data/site";
 const navigation = [
     {label: "Inicio", to: "/"},
     {label: "Nosotros", to: "/nosotros"},
+    {label: "Equipo", to: "/equipo"},
     {label: "Servicios", to: "/servicios"},
     {label: "Especialidades", to: "/especialidades"},
     {label: "Tienda", to: "/tienda"},
@@ -120,6 +121,7 @@ export function SiteFooter() {
                     <p className="footer-heading">Navegación</p>
                     <div className="mt-5 flex flex-col gap-3 text-sm text-white/65">
                         <Link to="/nosotros" className="transition-colors hover:text-brand-orange">Nosotros</Link>
+                        <Link to="/equipo" className="transition-colors hover:text-brand-orange">Equipo</Link>
                         <Link to="/servicios" className="transition-colors hover:text-brand-orange">Servicios</Link>
                         <Link to="/tienda" className="transition-colors hover:text-brand-orange">Tienda PetHome</Link>
                         <Link to="/blog" className="transition-colors hover:text-brand-orange">Blog</Link>
