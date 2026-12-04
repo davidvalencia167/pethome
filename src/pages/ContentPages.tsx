@@ -123,7 +123,6 @@ export function About() {
                     </motion.div>
                 </div>
             </section>
-            <TeamContent />
         </div>
     )
 }
