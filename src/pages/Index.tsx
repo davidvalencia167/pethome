@@ -42,7 +42,7 @@ export default function Index() {
                         <div className="mt-10 grid max-w-135 grid-cols-3 gap-3 border-t border-brand-navy/15 pt-5">
                             {
                                 trustPoints.map(({icon: Icon, label, detail}) => 
-                                    <div key={label} className="flex flex-col gap-1.5"><Icon size={19} className="text-brand-orange" strokeWidth={1.8}/><span className="text-xs font-extrabold leading-4 text-brand-navy sm:text-sm">{label}</span><span className="text-[11px] text-brand-navy/50">{detail}</span></div>
+                                    <div key={label} className="flex flex-col gap-1.5"><Icon size={22} className="text-brand-orange" strokeWidth={1.8}/><span className="text-xs font-extrabold leading-4 text-brand-navy sm:text-sm">{label}</span><span className="text-[11px] text-brand-navy/50">{detail}</span></div>
                                 )
                             }
                         </div>
@@ -69,7 +69,7 @@ export default function Index() {
                     {
                         services.map(({icon: Icon, title, text}, index) => 
                             <motion.div key={title} initial="hidden" whileInView="visible" viewport={{once: true, amount: 0.3}} variants={reveal} transition={{delay: index * 0.08}} className="flex gap-4 border-brand-navy/10 py-6 md:border-r md:px-7 md:first:pl-0 md:last:border-0 lg:py-7">
-                                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-cream text-brand-orange"><Icon size={19}/></span>
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-cream text-brand-orange"><Icon size={25}/></span>
                                 <div>
                                     <h2 className="text-sm font-extrabold tracking-tight text-brand-navy">{title}</h2>
                                     <p className="mt-1 text-xs leading-5 text-brand-navy/55">{text}</p>

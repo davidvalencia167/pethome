@@ -29,7 +29,7 @@ export function SiteHeader() {
         <header className="sticky top-0 z-50 border-b border-brand-navy/10 bg-white/95 backdrop-blur-xl">
             <div className="mx-auto flex h-16 max-w-360 items-center justify-between px-5 sm:px-8 lg:px-12">
                 <Link to="/" className="flex items-center gap-3" aria-label="PetHome Inicio">
-                    <img src={logo} alt="PetHome Clínica Veterinaria" className="h-12 w-auto object-contain" />
+                    <img src={logo} alt="PetHome Clínica Veterinaria" className="h-20 w-auto object-contain" />
                 </Link>
 
                 <nav className="hidden items-center gap-4 xl:flex 2xl:gap-5" aria-label="Navegación Principal">

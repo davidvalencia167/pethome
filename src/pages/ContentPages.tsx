@@ -21,12 +21,14 @@ import Katherine from "../assets/Katherine Contreras - Med Vet.jpg";
 import Brillith from "../assets/Brillith Vergel - Med Vet.jpg";
 import Alejandra from "../assets/Alejandra Sandoval - Med Vet.jpg";
 import Julieth from "../assets/Julieth Hernández.jpeg";
+import Xiomara from "../assets/Xiomara.jpeg";
 import Manuel from "../assets/Manuel Maldonado - Aux Vet.jpeg";
 import Johnnier from "../assets/Johnnier Camacho - Aux Vet.jpg";
 import Yender from "../assets/Yender Maldonano - Aux Vet.jpg";
 import Brayan from "../assets/Brayan.jpeg";
 import GladysSerrano from "../assets/Gladys Serrano.jpeg";
 import AnyelaContreras from "../assets/Anyela Contreras.jpeg";
+import MariaFernanda from "../assets/María Fernanda.jpeg";
 import IlaMadera from "../assets/Ila  Madera.jpeg";
 import Omaira from "../assets/Omaira.jpeg";
 import PedroSerrano from "../assets/Pedro Serrano - Conductor.jpg";
@@ -135,7 +137,8 @@ const teamAreas = [
             { name: "Katherine Contreras", role: "Médico veterinario", image: Katherine },
             { name: "Brillith Vergel", role: "Médico veterinario", image: Brillith },
             { name: "Alejandra Sandoval", role: "Médico veterinario · Aspirante a especialización en anestesia veterinaria", image: Alejandra },
-            { name: "Julieth Hernández", role: "Médico veterinario", image: Julieth }
+            { name: "Julieth Hernández", role: "Médico veterinario", image: Julieth },
+            { name: "Xiomara Odette", role: "Médico veterinario", image: Xiomara },
         ],
     },
 
@@ -156,11 +159,12 @@ const teamAreas = [
     },
 
     {
-        title: "Administración y contabilidad",
+        title: "Recepción",
         members: [
             { name: "Gladys Serrano Ch", role: "Contador público · Administradora de PetHome", image: GladysSerrano },
             { name: "Anyela Contreras", role: "Auxiliar contable · Aspirante a contador público", image: AnyelaContreras },
             { name: "Ila  Madera", role: "Recepción Veterinaria", image: IlaMadera },
+            { name: "María Fernanda", role: "Administrador de empresa : recepción Veterianria", image: MariaFernanda},
         ],
     },
 
